@@ -8,8 +8,10 @@ class Cart{
 
     }
     async validateCart(){
-     await this.item.waitFor()
-     await expect(this.item).toBeVisible()   
+     /*await this.item.waitFor()
+     await expect(this.item).toBeVisible()  */
+     //modified
+      await expect(this.item.first()).toBeVisible() 
     }
     async clickCheckout(){
      await this.checkOutBtn.click()   

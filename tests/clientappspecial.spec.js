@@ -21,8 +21,10 @@ for(let i=0;i<count;i++){
     }
 }
 await page.locator("#shopping_cart_container").click()
-await page.locator(".inventory_item_name").waitFor()
-await expect(page.locator(".inventory_item_name")).toBeVisible()
+/*await page.locator(".inventory_item_name").waitFor()
+await expect(page.locator(".inventory_item_name")).toBeVisible()*/
+//modified
+await expect(page.locator(".inventory_item_name").first()).toBeVisible()
 
 await page.getByRole("button",{name:"Checkout"}).click()
 await page.getByPlaceholder("First Name").fill("Swathi")
