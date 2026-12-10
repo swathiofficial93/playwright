@@ -3,7 +3,7 @@ import { Login } from "./Login"
 import { Dashboard } from "./Dashboard"
 import { Cart } from "./Cart"
 import { ShippingDetails } from "./ShippingDetails"
-import Summary from "../Pages/Summary"
+import {Summary } from "./Summary"
 
 /*const Cart = require("./Cart")
 const Dashboard = require("./Dashboard")

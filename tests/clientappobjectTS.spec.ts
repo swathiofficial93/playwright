@@ -1,5 +1,5 @@
-import test from "@playwright/test";
-import PoManager from "../Pages/poManager";
+import { test } from "@playwright/test";
+import { PoManager } from "../PagesTS/PoManager";
 import { customtest } from "../utilsTS/testdata";
 const testdata=JSON.parse(JSON.stringify(require("../utils/placeOrderTestData.json")))//Accessing Json data from json file
 for(let data of testdata){
