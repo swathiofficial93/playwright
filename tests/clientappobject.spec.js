@@ -4,7 +4,7 @@ const Dashboard = require("../Pages/Dashboard")
 const Cart = require("../Pages/Cart")
 const ShippingDetails = require("../Pages/ShippingDetails")
 const Summary = require("../Pages/Summary")*/
-const PoManager = require("../Pages/poManager")
+const PoManager = require("../Pages/PoManager")
 const { customtest } = require("../utils/testData")
 const testData=JSON.parse(JSON.stringify(require('../utils/placeOrderTestData.json')))
 //here we have imported from json file using require keyword, and the json data conversion using stringify
