@@ -1,3 +1,4 @@
+/// <reference types="node" />
 const config = ({
   testDir:"./tests",
   timeout:40*1000,
