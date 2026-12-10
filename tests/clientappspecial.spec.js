@@ -26,6 +26,7 @@ await expect(page.locator(".inventory_item_name")).toBeVisible()*/
 //modified
 await expect(page.locator(".inventory_item_name").first()).toBeVisible()
 
+
 await page.getByRole("button",{name:"Checkout"}).click()
 await page.getByPlaceholder("First Name").fill("Swathi")
 await page.getByPlaceholder("Last Name").fill("Krishna")
