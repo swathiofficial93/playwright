@@ -43,7 +43,7 @@ await page.locator("#finish").click()
 
 
 await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!")
-await page.pause()
+//await page.pause()
 }) 
 //To run debug mode
 //npx playwright test clientapp.spec.js --debug

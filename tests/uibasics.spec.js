@@ -80,7 +80,7 @@ await page.locator(".list-group-item").nth(0).click()
 await page.locator("#single-input-field").fill("Hello World")
 await page.locator("#button-one").click()
 await expect(page.locator("#message-one")).toHaveText("Your Message : Hello World")
-await page.pause()//debug mode
+//await page.pause()//debug mode
 
 })
 //Child window and new tab
@@ -98,7 +98,7 @@ page.evaluate(()=>window.open("https://www.saucedemo.com"))
 const newTab=await context.newPage()
 await newTab.goto("https://www.github.com")
 console.log("child window and new tab opened successfully")
-await page.pause()
+//await page.pause()
 })
 
 //code generated using codegen 
@@ -150,7 +150,7 @@ await page.getByPlaceholder("Message").fill("Hello World")
 await page.getByRole("button",{name:"Show Message"}).click()
 await expect(page.getByText("Your Message : Hello World")).toBeVisible()
 
-await page.pause()
+//await page.pause()
 })
 
 //Calendar Validation
@@ -182,5 +182,5 @@ else{
 await page.getByText(year.toString(),{exact:true}).click()
 await page.locator(".month").nth(month-1).click()
 await page.getByText(date.toString(),{exact:true}).click()
-await page.pause()
+//await page.pause()
 })

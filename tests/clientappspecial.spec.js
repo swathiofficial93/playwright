@@ -36,5 +36,5 @@ console.log(await page.locator(".summary_subtotal_label").textContent())//used s
 await expect(page.locator(".summary_subtotal_label")).toBeVisible()//used same
 await page.getByRole("button",{name:"Finish"}).click()
 await expect(page.getByText("Thank you for your order!")).toBeVisible()
-await page.pause()
+//await page.pause()
 })

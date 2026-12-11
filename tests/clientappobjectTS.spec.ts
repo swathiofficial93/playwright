@@ -52,5 +52,5 @@ await dashboard.moveToCart();
 const cart=pomanager.getCart()
 await cart.validateCart()
 await cart.clickCheckout() 
-await page.pause()  
+//await page.pause()  
 })

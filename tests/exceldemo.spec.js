@@ -51,7 +51,7 @@ await page.locator("#file-upload").setInputFiles("C:/Users/MSI/Downloads/Obsqura
 await page.locator("#file-submit").click();
 await expect(page.locator("h3")).toHaveText("File Uploaded!");
 console.log("Edited File Uploaded successfully")
-await page.pause()
+//await page.pause()
 })
 
 
