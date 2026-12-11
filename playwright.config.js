@@ -6,10 +6,13 @@ const config = ({
   expect:{
     timeout:30*1000
   },
-  reporter:"html",
+  reporter:[
+    ['html'],
+    ['allure-playwright']
+  ],
   use:{
     browserName:"chromium",
-    headless:true,
+    headless:false,
     screenshot:'on',
     video:'on',
     trace:'on'
