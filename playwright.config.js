@@ -2,7 +2,6 @@
 const config = ({
   testDir:"./tests",
   timeout:40*1000,
-  workers:1,
   expect:{
     timeout:30*1000
   },
