@@ -41,7 +41,7 @@ await summary.verifySummary()
 await summary.clickFinish()
 })
 }
-/*customtest("customized testcase",async({page,testDataForOrder})=>{ //here passing as fixtures
+customtest("customized testcase",async({page,testDataForOrder})=>{ //here passing as fixtures
 const pomanager=new PoManager(page)
 //Login object  creation
 //const login=new Login(page)
@@ -58,4 +58,4 @@ await dashboard.moveToCart();
 const cart=pomanager.getCart()
 await cart.validateCart()
 await cart.clickCheckout()
-})*/
+})
